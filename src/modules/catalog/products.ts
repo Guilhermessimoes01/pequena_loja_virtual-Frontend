@@ -11,19 +11,19 @@ export type Product = {
 export const products: Product[] = [
   {
     id: 'essencial',
-    name: 'Plano Essencial',
-    category: 'Para começar',
+    name: 'Fluxo Essencial',
+    category: 'Controle pessoal',
     price: 49,
     image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=500&q=80',
-    description: 'Tudo o necessário para organizar seus pagamentos.',
+    description: 'Organize receitas, despesas, metas e categorias em um painel simples.',
   },
   {
     id: 'profissional',
-    name: 'Plano Profissional',
-    category: 'Mais escolhido',
+    name: 'Fluxo Profissional',
+    category: 'Gestão completa',
     price: 129,
     featured: true,
     image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=500&q=80',
-    description: 'Mais controle, automações e acompanhamento.',
+    description: 'Controle financeiro avançado para empresas pequenas e profissionais.',
   },
 ]

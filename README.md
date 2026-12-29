@@ -1,6 +1,8 @@
-# Juntos — Checkout Front-end
+# Fluxo — Loja de Controle Financeiro
 
-Aplicação responsiva de loja e checkout construída para o desafio técnico de Desenvolvedor Front-end Júnior.
+O **Fluxo** é uma plataforma de controle financeiro para pessoas e pequenas empresas. A loja vende assinaturas mensais com recursos para organizar receitas, despesas, metas, categorias e acompanhar a situação financeira.
+
+O plano **Essencial** atende ao controle pessoal. O plano **Profissional** oferece recursos avançados para pequenos negócios e profissionais independentes.
 
 ## Funcionalidades
 
@@ -59,6 +61,10 @@ Não registre credenciais administrativas no navegador nem publique o token em r
 ## Gateway utilizada
 
 Juntos Se Faz Gateway — ambiente staging.
+
+## Informação de custos
+
+Houve pagamento relacionado à utilização do gateway Juntos Se Faz neste projeto. Conforme o desafio técnico, essa cobrança deve ser comunicada no momento da entrega do teste e o valor pago deve ser reembolsado integralmente.
 
 - Landing: https://www.juntosefaz.com.br/gateway
 - API: https://www.juntosefaz.com.br/gateway/docs

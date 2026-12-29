@@ -39,8 +39,8 @@ function App() {
     <main className="app-shell">
       <header className="topbar">
         <button className="brand" type="button" onClick={() => setPayment({ status: 'idle' })}>
-          <span className="brand-mark">J</span>
-          <span>juntos.</span>
+          <span className="brand-mark">F</span>
+          <span>Fluxo Financeiro</span>
         </button>
         <div className="secure-label">
           <span className="secure-dot" />
@@ -53,8 +53,8 @@ function App() {
           <div className="step-heading">
             <span>01</span>
             <div>
-              <p>Escolha seu plano</p>
-              <h1>Comece sua jornada</h1>
+              <p>Escolha sua assinatura</p>
+              <h1>Organize suas finanças</h1>
             </div>
           </div>
           <div className="product-grid">
